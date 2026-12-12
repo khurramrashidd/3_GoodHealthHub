@@ -1,5 +1,8 @@
 # GoodHealthHub
 
+**Live demo:** https://three-goodhealthhub.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 GoodHealthHub is a web application focused on promoting health and well-being by providing tools to manage medicine inventory, register for health camps, track vaccinations, and more.
 
 ## Features
